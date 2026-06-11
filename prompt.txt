@@ -1,0 +1,13 @@
+make a ui for a rock-paper-scissors ai, with a place to count the points for the player and the ai. and with 3 choises for the player to choose rock or paper or scissors.
+make it that the ai knowes that rock beats scissors, that paper beats rock and that scissors beats paper.
+turn the words rock, paper and scissors into the numbers 1, 2 and 3 and make tthe ai randomly choose one to play.
+add a reset button at the bottom of the ui that puts the point count for the player and the ai back to zero point
+make it so that a match is 3 counts and that it is best out of 3, and the winner of a round gets one pount to his score
+make it so that the ai or the player only gets a point of they win a match, so out of the 3 rounds you need to win atleased 2 to win a match and a match only ends when the 3 rounds are 
+add a new match buton that starts a new match but keeps the score of the matches won by the plater and the ai
+make it that the choises rock, paper and scissors that the player can choose get icons
+add above the ui a icon of a robot with R.P.S. above it standing for Rookie.Play.System
+give the ui a old retro style
+make it that the choice that the computer makes is completely random
+add to the side a win to loose ratio and the amount of matches that have been played and with % of win and % of loose of the player
+add the amount of ties to the statistics
